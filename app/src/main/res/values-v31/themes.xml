@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_splash</item>
+        <item name="android:windowSplashScreenBackground">#212727</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/gst_splash_icon</item>
+    </style>
+</resources>
